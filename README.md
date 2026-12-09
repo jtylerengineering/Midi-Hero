@@ -53,7 +53,7 @@ All of the STL files are in the STL folder.
 
 ## Quick Links
 **Most links are closed until week 8, to ensure that the final product is functioning as well as possible**
-[Onshape Link-- closed]()
+[Onshape Link-- closed](https://cad.onshape.com/documents/803e019473915473284985b7/w/5369c7bf15a9c38f460e8f27/e/f2d734321c1a94608b217b1a?renderMode=0&uiState=6b196dabd8ab0d38f23299e4)
 
 [MakerWorld Project-- closed]()
 
